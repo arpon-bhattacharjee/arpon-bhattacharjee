@@ -12,9 +12,9 @@
 
 I’m a Computer Science & Engineering graduate (Data Science major) from East West University, currently working as an **IT Support Engineer** at Best Radiological Solution. I connect users, engineers and data: gathering requirements, finding bottlenecks and building dashboards that make the next step clear.
 
-- 🔍 Seeking opportunities in **Data Analysis** and **Business Analysis**
-- 📚 AI-Driven Data Analytics Career Track, Ostad (2026)
-- 🗣️ Bangla (native) · English (professional working proficiency)
+- Seeking opportunities in **Data Analysis** and **Business Analysis**
+- AI-Driven Data Analytics Career Track, Ostad (2026)
+- Bangla (native) · English (professional working proficiency)
 
 <img src="./assets/pipeline.svg" alt="Workflow: gather, clean, model, visualize, decide" width="100%">
 
@@ -37,9 +37,9 @@ I’m a Computer Science & Engineering graduate (Data Science major) from East W
 
 ## Research
 
-- 🏆 **Deep Learning and Non-Contrast CT for Widespread Pancreatic Cancer Detection**: Best Paper Award, Springer ICIDA · [Read](https://link.springer.com/chapter/10.1007/978-981-96-6303-3_38)
-- 🍎 **Ball Shundari Apple Plum Image Dataset** (2022): co-contributor
-- 📄 **Apple Plum BD image dataset**: co-contributor, under review at *Data in Brief*
+- **Deep Learning and Non-Contrast CT for Widespread Pancreatic Cancer Detection**: Best Paper Award, Springer ICIDA · [Read](https://link.springer.com/chapter/10.1007/978-981-96-6303-3_38)
+- **Ball Shundari Apple Plum Image Dataset** (2022): co-contributor
+- **Apple Plum BD image dataset**: co-contributor, under review at *Data in Brief*
 
 ## Leadership
 
