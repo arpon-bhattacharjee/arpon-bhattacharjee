@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="100" viewBox="0 0 850 100" role="img" aria-label="Let us turn your data into decisions">
+<style>.s{font-family:Georgia,'Times New Roman',serif}.n{font-family:'Segoe UI',Helvetica,Arial,sans-serif}.w{animation:w 8s linear infinite}@keyframes w{to{transform:translateX(-425px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.dot{display:none}}</style>
+<rect width="850" height="100" rx="16" fill="#0d1321"/>
+<rect x="8" y="8" width="834" height="84" rx="11" fill="none" stroke="#d4af6a" stroke-opacity=".35"/>
+<text x="425" y="42" class="s" font-size="19" fill="#f4efe4" text-anchor="middle" font-style="italic">Let’s turn your data into decisions.</text><svg x="10" width="830" height="90" viewBox="0 0 830 100" preserveAspectRatio="none"><path class="w" d="M0 70 q106 -28 212 0 t213 0 q106 -28 212 0 t213 0 q106 -28 212 0 t213 0 V100 H0Z" fill="#d4af6a" fill-opacity=".25"/></svg></svg>
